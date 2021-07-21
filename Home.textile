@@ -2,7 +2,7 @@
 以下为照片分类：
 旅拍：
 2021 西安-延安
-2019 日本
+"2019 日本":https://github.com/reginaliuyuhan/photos/wiki/2019-japan
 2019 徽州
 2018 北欧
 2017及以前
