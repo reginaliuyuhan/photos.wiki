@@ -1,15 +1,15 @@
 欢迎来到lyh的个人照片空间！
 以下为照片分类：
 旅拍：
-2021 西安-延安
-"2019 日本":https://github.com/reginaliuyuhan/photos/wiki/2019-japan
-2019 徽州
-2018 北欧
-2017及以前
+"2021 西安-延安":https://github.com/reginaliuyuhan/photos/wiki/2021-西安延安
+"2019 日本":https://github.com/reginaliuyuhan/photos/wiki/2019-日本
+"2019 徽州":https://github.com/reginaliuyuhan/photos/wiki/2019-徽州
+"2018 北欧":https://github.com/reginaliuyuhan/photos/wiki/2018-北欧
+"2017及以前":https://github.com/reginaliuyuhan/photos/wiki/2017-及以前旅行片段
 
 生活片段：
-花草树木
-飞鸟天色
-老北京城
-其余
+"花草树木":https://github.com/reginaliuyuhan/photos/wiki/花草树木
+"飞鸟天色":https://github.com/reginaliuyuhan/photos/wiki/飞鸟天色
+"老北京城":https://github.com/reginaliuyuhan/photos/wiki/老北京城
+"其余":https://github.com/reginaliuyuhan/photos/wiki/其余
 
